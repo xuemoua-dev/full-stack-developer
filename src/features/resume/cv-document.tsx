@@ -196,7 +196,7 @@ export function CvDocument({ lang }: { lang: Lang }) {
           <Field label={text.email}>{contact.email}</Field>
           <Field label={text.address}>{contact.address}</Field>
           <SidebarHeading>{text.social}</SidebarHeading>
-          <Field label={text.website}>{person.website}</Field>
+          <Field label={text.website}>{new URL(person.website).host}</Field>
           {contact.social.map((link, index) => (
             <Field key={index} label={link.label.toUpperCase()}>{link.value}</Field>
           ))}

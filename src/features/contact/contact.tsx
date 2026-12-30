@@ -6,7 +6,6 @@ import { getText } from "@/i18n/text";
 import { getPortfolio } from "@/lib/content/store";
 import { ContactForm } from "@/features/contact/contact-form";
 import { CopyButton } from "@/features/contact/copy-button";
-import { getSite } from "@/lib/site";
 
 /** "+8562077412886" becomes "+856 20 77 412 886". */
 function formatPhone(phone: string) {
@@ -19,7 +18,6 @@ const linkClass =
 export function Contact({ lang }: { lang: Lang }) {
   const { contact, person } = getPortfolio(lang);
   const { contact: text, cv, form } = getText(lang);
-  const showWebsite = new URL(person.website).origin !== getSite(lang).url;
   const canSend = Boolean(process.env.RESEND_API_KEY && process.env.CONTACT_FROM);
 
   return (
@@ -67,14 +65,12 @@ export function Contact({ lang }: { lang: Lang }) {
               <dt className="text-soft">{text.address}</dt>
               <dd>{contact.address}, {text.country}</dd>
             </div>
-            {showWebsite && (
-              <div className="sm:col-span-2">
-                <dt className="text-soft">{text.website}</dt>
-                <dd>
-                  <a href={person.website} className={linkClass}>{new URL(person.website).host}</a>
-                </dd>
-              </div>
-            )}
+            <div className="sm:col-span-2">
+              <dt className="text-soft">{text.website}</dt>
+              <dd>
+                <a href={person.website} className={linkClass}>{new URL(person.website).host}</a>
+              </dd>
+            </div>
           </dl>
         </div>
 
