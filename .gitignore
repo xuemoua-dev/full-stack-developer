@@ -1,0 +1,16 @@
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+.env*
+!.env.example
+.vercel/
+.DS_Store
+npm-debug.log*
+.backup/
+
+# Admin account, and the copy of the content from before the last save
+content/admin.json
+content/*.tmp
+content/portfolio.previous.json

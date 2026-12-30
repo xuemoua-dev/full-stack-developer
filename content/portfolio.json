@@ -1,0 +1,588 @@
+{
+  "person": {
+    "honorific": {
+      "lo": "ທ້າວ",
+      "en": "Mr."
+    },
+    "firstName": {
+      "lo": "ຊືມົວ",
+      "en": "Xuemoua"
+    },
+    "lastName": {
+      "lo": "ຢົງຈື້",
+      "en": "Yongchue"
+    },
+    "title": {
+      "lo": "ນັກພັດທະນາ Full Stack",
+      "en": "Full stack developer"
+    },
+    "photo": {
+      "src": "/images/xuemoua-yongchue-headshot.jpg",
+      "cutout": "/images/xuemoua-yongchue-arms-crossed.webp",
+      "alt": {
+        "lo": "ຊືມົວ ຢົງຈື້ ໃສ່ເສື້ອໂປໂລສີຄຣີມ ຢືນກອດເອິກ",
+        "en": "Xuemoua Yongchue in a cream polo shirt, with arms crossed"
+      },
+      "width": 830,
+      "height": 1500
+    },
+    "dateOfBirth": {
+      "lo": "08 ທັນວາ 1995",
+      "en": "08 December 1995"
+    },
+    "placeOfBirth": {
+      "lo": "ແຂວງຊຽງຂວາງ",
+      "en": "Xiengkhouang Province"
+    },
+    "nationality": {
+      "lo": "ລາວ",
+      "en": "Lao"
+    },
+    "website": "https://xuemouadev.netlify.app"
+  },
+  "siteDescription": {
+    "lo": "ຊືມົວ ຢົງຈື້ ເປັນນັກພັດທະນາ Full Stack ໃນນະຄອນຫຼວງວຽງຈັນ, ໃຊ້ React, Next.js, NestJS ແລະ TypeScript. ເບິ່ງປະສົບການເຮັດວຽກ, ທັກສະ ແລະ CV.",
+    "en": "Xuemoua Yongchue is a full stack developer in Vientiane, Laos, working with React, Next.js, NestJS and TypeScript. See work experience, skills and CV."
+  },
+  "hero": {
+    "greeting": {
+      "lo": "ສະບາຍດີ, ຂ້ອຍແມ່ນ",
+      "en": "Hello, I'm"
+    },
+    "headline": {
+      "lo": "ນັກພັດທະນາ Full Stack ໃນນະຄອນຫຼວງວຽງຈັນ, ລາວ",
+      "en": "Full stack developer in Vientiane, Laos"
+    },
+    "introduction": {
+      "lo": "ຂ້ອຍສ້າງແອັບພລິເຄຊັນເວັບ ຕັ້ງແຕ່ໜ້າຈໍຜູ້ໃຊ້ຈົນຮອດເຊີບເວີ ແລະ ມັກທົດລອງເທັກໂນໂລຊີໃໝ່ທີ່ຊ່ວຍໃຫ້ການພັດທະນາດີຂຶ້ນ.",
+      "en": "I build web applications from the interface to the server, and I enjoy trying new technology that makes development better."
+    }
+  },
+  "about": [
+    {
+      "lo": "ຂ້ອຍອາໄສຢູ່ນະຄອນຫຼວງວຽງຈັນ ແລະ ເປັນນັກພັດທະນາ Full Stack ຢູ່ AIDC TECH. ຂ້ອຍພັດທະນາ ແລະ ດູແລແອັບພລິເຄຊັນເວັບດ້ວຍ React, Next.js, NestJS ແລະ TypeScript.",
+      "en": "I live in Vientiane Capital and work as a full stack developer at AIDC TECH, where I build and maintain web applications with React, Next.js, NestJS and TypeScript."
+    },
+    {
+      "lo": "ຂ້ອຍຮຽນວິທະຍາສາດຄອມພິວເຕີ ທີ່ມະຫາວິທະຍາໄລແຫ່ງຊາດລາວ. ຫຼັງຈາກນັ້ນ ຂ້ອຍໄດ້ສ້າງເວັບໄຊ ແລະ ແອັບມືຖື, ສະໜັບສະໜູນຊອບແວ ແລະ ຮາດແວ, ອອກແບບເຄືອຂ່າຍຄອມພິວເຕີ ແລະ ນຳພາທີມພັດທະນາ.",
+      "en": "I studied computer science at the National University of Laos. Since then I have built websites and a mobile application, supported software and hardware, designed a computer network, and led development teams."
+    }
+  ],
+  "summary": {
+    "overview": {
+      "lo": "ຂ້ອຍເຮັດວຽກດ້ານຊອບແວ ແລະ ໄອທີ ຕັ້ງແຕ່ເດືອນກໍລະກົດ 2020 ໃນ 6 ບໍລິສັດຢູ່ລາວ. ຂ້ອຍເລີ່ມຈາກວິສະວະກອນຊອບແວລະດັບຕົ້ນ ແລະ ປັດຈຸບັນເປັນນັກພັດທະນາ Full Stack.",
+      "en": "I have worked in software and IT since July 2020, at six companies in Laos. I started as a junior software engineer and am now a full stack developer."
+    },
+    "expertise": {
+      "lo": "ການຂຽນໂປຣແກຣມແມ່ນຄວາມຊຳນານຂອງຂ້ອຍ. ຂ້ອຍພັດທະນາບໍລິການໃຫ້ລູກຄ້າທຸກຂະໜາດ ທັງ frontend ແລະ backend.",
+      "en": "Programming is my specialty. I develop services for customers of all sizes, covering both frontend and backend."
+    },
+    "objective": {
+      "lo": "ຂ້ອຍຢາກສຶກສາເທັກໂນໂລຊີໃໝ່ຕໍ່ໄປ ເພື່ອປັບປຸງຂະບວນການພັດທະນາໃຫ້ດີຂຶ້ນ.",
+      "en": "I want to keep exploring new technologies that can improve the development process."
+    }
+  },
+  "cvProfile": {
+    "lo": "ຂ້າພະເຈົ້າຊຳນານດ້ານການຂຽນໂປຣແກຣມ ໂດຍສະເພາະການພັດທະນາບໍລິການໃຫ້ລູກຄ້າທຸກຂະໜາດ. ຂ້າພະເຈົ້າພ້ອມຮຽນຮູ້ເທັກໂນໂລຊີໃໝ່ສະເໝີ ເພື່ອປັບປຸງຂະບວນການພັດທະນາໃຫ້ດີຂຶ້ນ.",
+    "en": "I specialize in programming and I am particularly proficient in developing services for customers of all sizes. I am always eager to explore new technologies that can enhance the development process."
+  },
+  "contact": {
+    "email": "xuemoua995@gmail.com",
+    "phones": [
+      "+8562077412886",
+      "+8562055932540"
+    ],
+    "address": {
+      "lo": "ບ້ານດົງໂດກ, ເມືອງໄຊທານີ, ນະຄອນຫຼວງວຽງຈັນ",
+      "en": "Dongdok Village, Xaythany District, Vientiane Capital"
+    },
+    "social": [
+      {
+        "label": "Facebook",
+        "value": "xuemoua yongchue"
+      }
+    ]
+  },
+  "skills": [
+    {
+      "name": "C#",
+      "group": "Languages",
+      "level": 0.74,
+      "cvColumn": "skills"
+    },
+    {
+      "name": "PHP",
+      "group": "Languages",
+      "level": 0.78,
+      "cvColumn": "skills"
+    },
+    {
+      "name": "VB.NET",
+      "group": "Languages",
+      "level": 0.6,
+      "cvColumn": "skills"
+    },
+    {
+      "name": "Flutter",
+      "group": "Mobile",
+      "level": 0.63,
+      "cvColumn": "skills"
+    },
+    {
+      "name": "Nuxt.js",
+      "group": "Web frameworks",
+      "level": 0.68,
+      "cvColumn": "skills"
+    },
+    {
+      "name": "Microsoft Office",
+      "group": "Office tools",
+      "level": 0.7,
+      "cvColumn": "software"
+    },
+    {
+      "name": "TypeScript",
+      "group": "Languages",
+      "level": 0.6,
+      "cvColumn": "software"
+    },
+    {
+      "name": "React",
+      "group": "Web frameworks",
+      "level": 0.84,
+      "cvColumn": "software"
+    },
+    {
+      "name": "Next.js",
+      "group": "Web frameworks",
+      "level": 0.47,
+      "cvColumn": "software"
+    },
+    {
+      "name": "NestJS",
+      "group": "Web frameworks",
+      "level": 0.62,
+      "cvColumn": "software"
+    }
+  ],
+  "otherExpertise": [
+    {
+      "lo": "ອອກແບບເຄືອຂ່າຍຄອມພິວເຕີ",
+      "en": "Computer network design"
+    },
+    {
+      "lo": "ແກ້ໄຂບັນຫາຄອມພິວເຕີ",
+      "en": "Computer troubleshooting"
+    },
+    {
+      "lo": "ຊອບແວ ແລະ ຮາດແວ MAXHUB",
+      "en": "MAXHUB software and hardware"
+    }
+  ],
+  "languages": [
+    {
+      "name": {
+        "lo": "ມົ້ງ",
+        "en": "Hmong"
+      },
+      "proficiency": {
+        "lo": "ພາສາແມ່",
+        "en": "Native"
+      },
+      "level": 0.93
+    },
+    {
+      "name": {
+        "lo": "ລາວ",
+        "en": "Lao"
+      },
+      "proficiency": {
+        "lo": "ພາສາແມ່",
+        "en": "Native"
+      },
+      "level": 0.85
+    },
+    {
+      "name": {
+        "lo": "ອັງກິດ",
+        "en": "English"
+      },
+      "proficiency": {
+        "lo": "ປານກາງ",
+        "en": "Intermediate"
+      },
+      "level": 0.69
+    },
+    {
+      "name": {
+        "lo": "ເກົາຫຼີ",
+        "en": "Korean"
+      },
+      "proficiency": {
+        "lo": "ເບື້ອງຕົ້ນ",
+        "en": "Beginner"
+      },
+      "level": 0.27
+    }
+  ],
+  "experience": [
+    {
+      "role": {
+        "lo": "ນັກພັດທະນາ Full Stack",
+        "en": "Full Stack Developer"
+      },
+      "company": {
+        "lo": "ບໍລິສັດ AIDC TECH ຈຳກັດ",
+        "en": "AIDC TECH Co., Ltd"
+      },
+      "period": {
+        "start": {
+          "year": 2025,
+          "month": 9
+        },
+        "end": "present"
+      },
+      "description": {
+        "lo": "ພັດທະນາ ແລະ ດູແລແອັບພລິເຄຊັນເວັບແບບຄົບວົງຈອນ ທັງ frontend ແລະ backend ໂດຍໃຊ້ React.js, Next.js, NestJS ແລະ TypeScript.",
+        "en": "Develop and maintain end-to-end web applications covering both frontend and backend, using React.js, Next.js, NestJS and TypeScript."
+      }
+    },
+    {
+      "role": {
+        "lo": "ວິສະວະກອນຊອບແວ",
+        "en": "Software Engineer"
+      },
+      "company": {
+        "lo": "ບໍລິສັດ Zion Group ຈຳກັດຜູ້ດຽວ",
+        "en": "Zion Group Sole Co., Ltd"
+      },
+      "period": {
+        "start": {
+          "year": 2024,
+          "month": 8
+        },
+        "end": {
+          "year": 2025
+        }
+      },
+      "description": {
+        "lo": "ພັດທະນາຊອບແວ, ສະໜັບສະໜູນຊອບແວ ແລະ ຮາດແວ MAXHUB ແລະ ນຳພາທີມ.",
+        "en": "Developed software, supported MAXHUB software and hardware, and led the team."
+      }
+    },
+    {
+      "role": {
+        "lo": "ວິສະວະກອນຊອບແວລະດັບຕົ້ນ",
+        "en": "Junior Software Engineer"
+      },
+      "company": {
+        "lo": "ບໍລິສັດ Loca ຈຳກັດ",
+        "en": "Loca Company Limited"
+      },
+      "period": {
+        "start": {
+          "year": 2021,
+          "month": 4
+        },
+        "end": {
+          "year": 2024,
+          "month": 8
+        }
+      },
+      "description": {
+        "lo": "ພັດທະນາຊອບແວ, ສະໜັບສະໜູນທີມ ແລະ ນຳພາທີມ.",
+        "en": "Developed software, supported the team and led the team."
+      }
+    },
+    {
+      "role": {
+        "lo": "ວິສະວະກອນຊອບແວລະດັບຕົ້ນ",
+        "en": "Junior Software Engineer"
+      },
+      "company": {
+        "lo": "ບໍລິສັດ Lailaolab ICT Solutions ຈຳກັດ",
+        "en": "Lailaolab ICT Solutions Co., Ltd"
+      },
+      "period": {
+        "start": {
+          "year": 2020,
+          "month": 11
+        },
+        "end": {
+          "year": 2021,
+          "month": 2
+        }
+      },
+      "description": {
+        "lo": "ພັດທະນາແອັບມືຖືໃຫ້ກະຊວງແຜນການ ແລະ ການລົງທຶນ.",
+        "en": "Developed a mobile application for the Ministry of Planning and Investment."
+      }
+    },
+    {
+      "role": {
+        "lo": "ສະໜັບສະໜູນໄອທີ ແລະ ເຄືອຂ່າຍ",
+        "en": "IT Support and Network"
+      },
+      "company": {
+        "lo": "ບໍລິສັດ Techno Genius",
+        "en": "Techno Genius Company"
+      },
+      "period": {
+        "start": {
+          "year": 2020,
+          "month": 10
+        },
+        "end": {
+          "year": 2020,
+          "month": 11
+        }
+      },
+      "description": {
+        "lo": "ແກ້ໄຂບັນຫາຄອມພິວເຕີ ແລະ ອອກແບບລະບົບເຄືອຂ່າຍໃຫ້ບໍລິສັດ.",
+        "en": "Solved computer issues and designed a network system for the company."
+      }
+    },
+    {
+      "role": {
+        "lo": "ວິສະວະກອນຊອບແວລະດັບຕົ້ນ",
+        "en": "Junior Software Engineer"
+      },
+      "company": {
+        "lo": "108 JOBS",
+        "en": "108 JOBS"
+      },
+      "period": {
+        "start": {
+          "year": 2020,
+          "month": 7
+        },
+        "end": {
+          "year": 2020,
+          "month": 8
+        }
+      },
+      "description": {
+        "lo": "ພັດທະນາເວັບໄຊຂອງບໍລິສັດ.",
+        "en": "Developed the company website."
+      }
+    }
+  ],
+  "education": [
+    {
+      "institution": {
+        "lo": "ມະຫາວິທະຍາໄລແຫ່ງຊາດລາວ",
+        "en": "National University of Laos"
+      },
+      "faculty": {
+        "lo": "ຄະນະວິທະຍາສາດທຳມະຊາດ",
+        "en": "Faculty of Natural Science"
+      },
+      "department": {
+        "lo": "ພາກວິຊາວິທະຍາສາດຄອມພິວເຕີ",
+        "en": "Department of Computer Science"
+      },
+      "degree": {
+        "lo": "ປະລິນຍາຕີ ວິທະຍາສາດຄອມພິວເຕີ",
+        "en": "Bachelor's degree in Computer Science"
+      },
+      "period": {
+        "start": {
+          "year": 2016,
+          "month": 10
+        },
+        "end": {
+          "year": 2020,
+          "month": 8
+        }
+      }
+    }
+  ],
+  "projects": [
+    {
+      "title": {
+        "lo": "ແອັບພລິເຄຊັນເວັບແບບຄົບວົງຈອນ",
+        "en": "End-to-end web applications"
+      },
+      "client": "AIDC TECH",
+      "role": {
+        "lo": "ນັກພັດທະນາ Full Stack",
+        "en": "Full Stack Developer"
+      },
+      "description": {
+        "lo": "ແອັບພລິເຄຊັນເວັບທີ່ພັດທະນາ ແລະ ດູແລທັງ frontend ແລະ backend.",
+        "en": "Web applications built and maintained across frontend and backend."
+      },
+      "technologies": [
+        "React",
+        "Next.js",
+        "NestJS",
+        "TypeScript"
+      ],
+      "drawing": "stack"
+    },
+    {
+      "title": {
+        "lo": "ແອັບມືຖືສຳລັບກະຊວງແຜນການ ແລະ ການລົງທຶນ",
+        "en": "Mobile application for the Ministry of Planning and Investment"
+      },
+      "client": "Lailaolab ICT Solutions",
+      "role": {
+        "lo": "ວິສະວະກອນຊອບແວລະດັບຕົ້ນ",
+        "en": "Junior Software Engineer"
+      },
+      "description": {
+        "lo": "ແອັບມືຖືທີ່ພັດທະນາໃຫ້ກະຊວງໜຶ່ງຂອງລັດຖະບານລາວ.",
+        "en": "A mobile application developed for a Lao government ministry."
+      },
+      "technologies": [],
+      "drawing": "device"
+    },
+    {
+      "title": {
+        "lo": "ເວັບໄຊບໍລິສັດ 108 JOBS",
+        "en": "108 JOBS company website"
+      },
+      "client": "108 JOBS",
+      "role": {
+        "lo": "ວິສະວະກອນຊອບແວລະດັບຕົ້ນ",
+        "en": "Junior Software Engineer"
+      },
+      "description": {
+        "lo": "ພັດທະນາເວັບໄຊຂອງບໍລິສັດ.",
+        "en": "Development of the company's website."
+      },
+      "technologies": [],
+      "drawing": "page"
+    },
+    {
+      "title": {
+        "lo": "ລະບົບເຄືອຂ່າຍຂອງບໍລິສັດ",
+        "en": "Company network system"
+      },
+      "client": "Techno Genius",
+      "role": {
+        "lo": "ສະໜັບສະໜູນໄອທີ ແລະ ເຄືອຂ່າຍ",
+        "en": "IT Support and Network"
+      },
+      "description": {
+        "lo": "ເຄືອຂ່າຍຄອມພິວເຕີທີ່ອອກແບບໄວ້ໃຊ້ພາຍໃນບໍລິສັດ.",
+        "en": "A computer network designed for the company's own use."
+      },
+      "technologies": [],
+      "drawing": "network"
+    }
+  ],
+  "training": [
+    {
+      "title": {
+        "lo": "ຝຶກອົບຮົມການພັດທະນາເວັບໄຊ",
+        "en": "Website development training"
+      },
+      "detail": {
+        "lo": "ສະຖາບັນມິດຕະພາບລາວ-ເກົາຫຼີ 2018",
+        "en": "Lao-Korea Friendship Academy 2018"
+      },
+      "period": {
+        "start": {
+          "year": 2018,
+          "month": 7
+        },
+        "end": {
+          "year": 2018,
+          "month": 10
+        }
+      }
+    },
+    {
+      "title": {
+        "lo": "ໂຄງການ Access Microscholarship",
+        "en": "Access Microscholarship Program"
+      },
+      "detail": {
+        "lo": "1 ປີ 3 ເດືອນ, ສະໜັບສະໜູນໂດຍສະຖານທູດສະຫະລັດອາເມລິກາ",
+        "en": "1 year and 3 months, sponsored by the U.S. Embassy"
+      },
+      "period": {
+        "start": {
+          "year": 2014,
+          "month": 10
+        },
+        "end": {
+          "year": 2015,
+          "month": 12
+        }
+      }
+    }
+  ],
+  "volunteering": [
+    {
+      "title": {
+        "lo": "ໂຄງການ Speak Up 4.0",
+        "en": "Speak Up 4.0 project"
+      },
+      "detail": {
+        "lo": "ຈັດໂດຍ AIESEC ທີ່ Universiti Kebangsaan Malaysia. ສອນພາສາອັງກິດໃຫ້ນັກຮຽນມັດທະຍົມ.",
+        "en": "Organized by AIESEC in Universiti Kebangsaan Malaysia. Taught English to children in secondary school."
+      },
+      "period": {
+        "start": {
+          "year": 2019,
+          "month": 7
+        },
+        "end": {
+          "year": 2019,
+          "month": 8
+        }
+      }
+    },
+    {
+      "title": {
+        "lo": "ງານວາງສະແດງອາຊີບ ແລະ ການສຶກສາວຽງຈັນ ປະຈຳປີ 2019 ຄັ້ງທີ 9",
+        "en": "9th Annual Vientiane Career and Education Fair 2019"
+      },
+      "detail": {
+        "lo": "ອາສາສະໝັກ. ຈັດໂດຍ AIESEC in Laos ແລະ Lao American College.",
+        "en": "Volunteer. Conducted by AIESEC in Laos and Lao American College."
+      },
+      "period": {
+        "start": {
+          "year": 2019,
+          "month": 7
+        },
+        "end": {
+          "year": 2019,
+          "month": 7
+        },
+        "days": [
+          22,
+          23
+        ]
+      }
+    },
+    {
+      "title": {
+        "lo": "ງານວາງສະແດງອາຊີບ ແລະ ການສຶກສາວຽງຈັນ ປະຈຳປີ 2018 ຄັ້ງທີ 8",
+        "en": "8th Annual Vientiane Career and Education Fair 2018"
+      },
+      "detail": {
+        "lo": "ອາສາສະໝັກ. ຈັດໂດຍ AIESEC in Laos ແລະ Lao American College.",
+        "en": "Volunteer. Conducted by AIESEC in Laos and Lao American College."
+      },
+      "period": {
+        "start": {
+          "year": 2018,
+          "month": 7
+        },
+        "end": {
+          "year": 2018,
+          "month": 7
+        },
+        "days": [
+          7,
+          8
+        ]
+      }
+    }
+  ],
+  "references": []
+}

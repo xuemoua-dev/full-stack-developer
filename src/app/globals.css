@@ -1,0 +1,308 @@
+/* Hallmark · macrostructure: marquee hero with a travelling portrait · tone: technical, confident
+ * studied: yes · DNA-source: video (user reference) · anchor hue: mint 167, amber 72
+ * theme: studied-DNA · display: Host Grotesk · body: Hanken Grotesk
+ */
+@import "tailwindcss";
+
+/* Lao text: lo:leading-normal and so on. */
+@custom-variant lo (&:lang(lo));
+
+/* The light theme: light:hidden and so on. */
+@custom-variant light (&:where([data-theme="light"], [data-theme="light"] *));
+
+/* The dark theme is the first view. The 3D scene has its own lighting for each
+ * theme in src/features/scene/materials.ts. */
+:root {
+  color-scheme: dark;
+  --paper: oklch(14% 0.009 172);
+  --paper-raised: oklch(18.2% 0.013 172);
+  --paper-sunk: oklch(11.8% 0.008 172);
+  --ink: oklch(96% 0.008 165);
+  --ink-soft: oklch(77% 0.018 168);
+  --line: oklch(28% 0.016 172);
+  --edge: oklch(100% 0 0 / 0.06);
+  --panel: oklch(20.5% 0.03 170);
+  --on-panel: oklch(97% 0.008 165);
+  --on-panel-soft: oklch(80% 0.022 168);
+  --panel-glow: oklch(60% 0.11 168 / 0.32);
+  --accent: oklch(83% 0.145 167);
+  --accent-strong: oklch(89% 0.11 167);
+  --on-accent: oklch(19% 0.035 170);
+  --study: oklch(76% 0.055 200);
+  --activity: oklch(82% 0.145 72);
+  --danger: oklch(77% 0.13 25);
+  --glass: oklch(16% 0.012 172 / 0.82);
+  --haze: oklch(26% 0.04 170 / 0.8);
+  --glow: oklch(83% 0.145 167 / 0.09);
+  --raise: 0 1px 2px oklch(5% 0.01 172 / 0.4), 0 18px 40px -24px oklch(4% 0.01 172 / 0.9);
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+  --paper: oklch(97.4% 0.007 165);
+  --paper-raised: oklch(99.6% 0.002 165);
+  --paper-sunk: oklch(94% 0.012 167);
+  --ink: oklch(21% 0.025 172);
+  --ink-soft: oklch(43% 0.026 170);
+  --line: oklch(87.5% 0.016 168);
+  --edge: oklch(100% 0 0 / 0.9);
+  --panel: oklch(91% 0.045 167);
+  --on-panel: oklch(23% 0.035 170);
+  --on-panel-soft: oklch(38% 0.035 170);
+  --panel-glow: oklch(99% 0.02 165 / 0.75);
+  --accent: oklch(48% 0.1 167);
+  --accent-strong: oklch(41% 0.088 168);
+  --on-accent: oklch(99% 0.008 165);
+  --study: oklch(60% 0.075 210);
+  --activity: oklch(51.5% 0.122 58);
+  --danger: oklch(50% 0.18 27);
+  --glass: oklch(99% 0.004 165 / 0.82);
+  --haze: oklch(91.5% 0.045 167 / 0.9);
+  --glow: oklch(70% 0.12 167 / 0.12);
+  --raise: 0 1px 2px oklch(30% 0.03 172 / 0.06), 0 18px 40px -24px oklch(30% 0.05 172 / 0.3);
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-raised: var(--paper-raised);
+  --color-sunk: var(--paper-sunk);
+  --color-ink: var(--ink);
+  --color-soft: var(--ink-soft);
+  --color-line: var(--line);
+  --color-panel: var(--panel);
+  --color-on-panel: var(--on-panel);
+  --color-on-panel-soft: var(--on-panel-soft);
+  --color-accent: var(--accent);
+  --color-accent-strong: var(--accent-strong);
+  --color-on-accent: var(--on-accent);
+  --color-study: var(--study);
+  --color-activity: var(--activity);
+  --color-danger: var(--danger);
+  --color-glass: var(--glass);
+  --shadow-raise: var(--raise);
+  /* Lao letters come from the second font. */
+  --font-display: var(--font-host), var(--font-noto-lao), ui-sans-serif, sans-serif;
+  --font-sans: var(--font-hanken), var(--font-noto-lao), ui-sans-serif, sans-serif;
+  --radius-control: 0.625rem;
+  --radius-tile: 1rem;
+  --radius-panel: 1.75rem;
+  --ease-settle: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@layer base {
+  html {
+    overflow-x: clip;
+    scroll-behavior: smooth;
+    scroll-padding-top: 4.5rem;
+
+    /* Keeps focused fields and links clear of the bottom bar. */
+    @media (width < 64rem) {
+      scroll-padding-bottom: 6rem;
+    }
+  }
+
+  body {
+    overflow-x: clip;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--font-sans);
+    font-size: 1.0625rem;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3 {
+    font-family: var(--font-display);
+    font-weight: 600;
+    letter-spacing: -0.03em;
+    text-wrap: balance;
+    overflow-wrap: anywhere;
+  }
+
+  p { text-wrap: pretty; }
+
+  button { cursor: pointer; }
+
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+
+  html {
+    scrollbar-color: var(--line) var(--paper);
+  }
+
+  /* Lao has vowels and tone marks above and below its letters. They need taller
+   * lines, and tight letter spacing makes them collide. */
+  :lang(lo) {
+    --tracking-tight: 0em;
+    --leading-tight: 1.4;
+    --leading-snug: 1.5;
+    --leading-relaxed: 1.8;
+    --text-2xl--line-height: 1.45;
+    --text-3xl--line-height: 1.4;
+    --text-4xl--line-height: 1.35;
+    --text-5xl--line-height: 1.3;
+  }
+
+  body:lang(lo) { line-height: 1.75; }
+
+  :is(h1, h2, h3):lang(lo) { letter-spacing: 0; }
+
+  input, textarea {
+    caret-color: var(--accent);
+  }
+
+  input[type="checkbox"], input[type="range"] {
+    accent-color: var(--accent);
+  }
+
+  ::selection {
+    background: var(--accent);
+    color: var(--on-accent);
+  }
+}
+
+@keyframes page-enter {
+  from { opacity: 0.4; transform: translateY(8px); }
+}
+
+@keyframes bar-grow {
+  from { clip-path: inset(0 100% 0 0); }
+}
+
+@utility animate-page {
+  animation: page-enter 320ms var(--ease-settle);
+}
+
+/* The career chart draws from left to right, once. */
+@utility animate-bar {
+  animation: bar-grow 900ms var(--ease-settle) backwards;
+  animation-delay: calc(var(--i, 0) * 60ms + 150ms);
+}
+
+/* Card. The light that follows the pointer comes from TileGrid. */
+@utility tile {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-tile);
+  background: var(--paper-raised);
+  box-shadow: inset 0 1px 0 var(--edge), var(--raise);
+
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: radial-gradient(22rem circle at var(--mx, 50%) var(--my, 50%), var(--glow), transparent 70%);
+    opacity: 0;
+    transition: opacity 400ms var(--ease-settle);
+  }
+
+  @media (hover: hover) {
+    &:hover::before { opacity: 1; }
+  }
+}
+
+/* 3D scene. The canvas lies over the sections that own 3D objects and under the
+ * ones whose text has to stay in front. */
+.scene {
+  overflow: clip;
+  background: radial-gradient(62rem 44rem at 63% 26rem, var(--haze), transparent) no-repeat;
+}
+
+.scene > section {
+  position: relative;
+  z-index: 2;
+}
+
+.scene > section[data-stage="under"] {
+  z-index: 0;
+}
+
+.scene-holder {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.scene-canvas {
+  display: block;
+  width: 100%;
+  height: 100lvh;
+  will-change: transform;
+}
+
+/* Flat stand-ins for the 3D objects. They leave once the scene is drawn. */
+@utility flat-copy {
+  transition: opacity 500ms var(--ease-settle);
+
+  .scene[data-scene="on"] :not([data-flat]) > & {
+    opacity: 0;
+  }
+}
+
+/* The photo ends at the waist, so its lower part fades into the page. */
+@utility portrait-mask {
+  mask-image: linear-gradient(to top, transparent 2%, black 27%);
+}
+
+/* Cards stand up from the page while they scroll in. */
+@utility rise {
+  @media (prefers-reduced-motion: no-preference) {
+    @supports (animation-timeline: view()) {
+      transform-origin: 50% 100%;
+      animation: rise-up linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 90%;
+    }
+  }
+}
+
+@keyframes rise-up {
+  from { transform: perspective(1100px) translateY(70px) rotateX(-38deg) scale(0.94); }
+  to { transform: perspective(1100px); }
+}
+
+/* The career line fills while the list passes the middle of the screen. */
+@utility career-line {
+  transform-origin: 50% 0;
+
+  @media (prefers-reduced-motion: no-preference) {
+    @supports (animation-timeline: view()) {
+      animation: line-grow linear both;
+      animation-timeline: view();
+      animation-range: entry 45% exit 45%;
+    }
+  }
+}
+
+@keyframes line-grow {
+  from { transform: scaleY(0); }
+}
+
+/* The tile leans towards the pointer. TileGrid sets the two angles. */
+@utility lean {
+  @media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    transform: perspective(1000px) rotateX(var(--lean-x, 0deg)) rotateY(var(--lean-y, 0deg));
+    transition: transform 500ms var(--ease-settle);
+  }
+}
+
+/* A theme change fades from one page to the other. */
+::view-transition-group(root) { animation-duration: 260ms; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+
+  ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; }
+
+  *, ::before, ::after {
+    animation-duration: 1ms !important;
+    animation-delay: 0ms !important;
+    transition-duration: 1ms !important;
+  }
+}
